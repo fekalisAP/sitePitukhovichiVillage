@@ -1,0 +1,31 @@
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.music-player {
+  max-width: 400px;
+  margin: 0 auto;
+  margin-left: auto;
+  margin-right:  auto;
+  padding: 20px;
+  background-color: #f4f4f4;
+  border-radius: 10px;
+}
+h1 {
+  color: #333;
+}
+.album-info {
+  margin-bottom: 20px;
+}
+.album-info img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+.controls button {
+  padding: 10px 20px;
+  margin: 10px;
+}
